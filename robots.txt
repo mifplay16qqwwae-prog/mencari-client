@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mencariclientchets.netlify.app/sitemap.xml
