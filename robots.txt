@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mencariclientchets.netlify.app/sitemap.xml
+Sitemap: https://mifplay16qqwwae-prog.github.io/mencari-client/sitemap.xml
